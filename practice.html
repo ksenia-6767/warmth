@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <title>Исследование - Экономика тепла</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+  
+<body id="top">
+
+<header class="container py-5 ">
+   <h1 class="hero-title text-center"> Экономика тепла</h1>
+<p class="text-center"> О том, как дефицит близости становится источником прибыли</p>
+    <hr>
+   <nav class="nav flex-column flex-lg-row justify-content-lg-center">
+    <a class="nav-link" href="index.html">Главная</a>
+    <a class="nav-link" href="sell.html">Анатомия одиночества</a>
+    <a class="nav-link" href="deficit.html">Рынок близости</a>
+    <a class="nav-link" href="trigger.html">Стоимость тепла</a>
+    <a class="nav-link active" href="practice.html">Исследование</a>
+    <a class="nav-link" href="about.html">О проекте</a>
+</nav>
+    <hr>
+</header>
+
+<main class="container">
+
+    <h2>Исследование эмоционального потребления</h2>
+
+    <p>
+        Как часто мы покупаем вещи ради эмоционального
+        комфорта? Предлагаем задуматься о собственных
+        потребительских привычках.
+    </p>
+
+    <form class="survey-form"
+          action="https://httpbin.org/post"
+          method="post"
+          target="_blank">
+
+        <div class="survey-question">
+
+            <label for="comfort">
+                01 / Что помогает тебе почувствовать уют?
+            </label>
+
+            <input type="text"
+                   id="comfort"
+                   name="comfort_source"
+                   value="Общение с близкими"
+                   required>
+
+        </div>
+
+        <div class="survey-question">
+
+            <label for="expenses">
+                02 / Сколько рублей в месяц ты тратишь
+                на покупки "под настроение"?
+            </label>
+
+            <input type="number"
+                   id="expenses"
+                   name="monthly_emotional_expenses"
+                   value="3000"
+                   min="0"
+                   required>
+
+        </div>
+
+        <div class="survey-question">
+
+            <p>03 / Как часто ты покупаешь вещи
+                для улучшения настроения?</p>
+
+            <label class="radio-option">
+                <input type="radio"
+                       name="purchase_frequency"
+                       value="often"
+                       checked>
+                Часто
+            </label>
+
+            <label class="radio-option">
+                <input type="radio"
+                       name="purchase_frequency"
+                       value="sometimes">
+                Иногда
+            </label>
+
+            <label class="radio-option">
+                <input type="radio"
+                       name="purchase_frequency"
+                       value="rarely">
+                Редко
+            </label>
+
+        </div>
+
+        <div class="survey-question">
+
+            <p>04 / Что ты предпочтёшь после тяжёлого дня?</p>
+
+            <label class="radio-option">
+                <input type="radio"
+                       name="comfort_preference"
+                       value="meeting"
+                       checked>
+                Встречу с близким человеком
+            </label>
+
+            <label class="radio-option">
+                <input type="radio"
+                       name="comfort_preference"
+                       value="shopping">
+                Покупку чего-нибудь приятного
+            </label>
+
+            <label class="radio-option">
+                <input type="radio"
+                       name="comfort_preference"
+                       value="solitude">
+                Вечер наедине с собой
+            </label>
+
+        </div>
+
+        <button class="survey-button" type="submit">
+            Отправить ответы
+        </button>
+
+        <button class="survey-button" type="reset">
+            Сбросить
+        </button>
+
+    </form>
+
+    <p class="research-note">
+        Форма демонстрационная. Ответы отправляются
+        на тестовый сервер и не используются для
+        формирования исследовательской базы данных.
+        Не указывайте личную информацию.
+    </p>
+
+    <a class="end-page" href="#top">
+        В начало страницы
+    </a>
+
+</main>
+
+<footer>
+    <hr>
+    <p class="text-center">Экономика тепла — исследование денежной стоимости чувств </p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
+
+

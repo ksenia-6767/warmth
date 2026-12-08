@@ -1,0 +1,439 @@
+@font-face {
+    font-family: "NauryzRedKeds";
+    src: url("font/NauryzRedKeds/NAURYZREDKEDS.ttf");
+}
+body {
+    background-color: #F5F0E8;
+    color: #30251F;
+    font-family: "Unbounded", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+}
+.hero-title {
+    font-family: "NauryzRedKeds", sans-serif;
+    font-size: 80px;
+    font-weight: normal;
+    letter-spacing: 0px;
+    line-height: 1;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: "NauryzRedKeds", sans-serif;
+    font-weight: normal;
+}
+.nav-link {
+    color: #30251F;
+    font-size: 13px;
+}
+
+.nav-link:hover {
+    color: #98452E;
+}
+
+.nav-link.active {
+    color: #98452E;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+.hero-image {
+    width: 70%;
+    height: auto;
+}
+.page-navigation {
+    display: flex;
+    justify-content:space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 0;
+    margin: 40px 0;
+    border-top: 1px solid #30251F;
+    border-bottom: #30251F 1px solid;
+}
+.page-navigation a {
+    color: #30251F;
+    font-size: 13px;
+    text-decoration: none;
+   
+}
+.page-navigation a:hover {
+    color: #98452E;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+.content-section {
+    margin-bottom: 60px;
+}
+
+.stat-card {
+    border: 1px solid #30251F;
+    padding: 25px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-number {
+    font-family: "NauryzRedKeds", sans-serif;
+    font-size: 45px;
+    color: #98452E;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.stat-card a {
+    color: #30251F;
+    font-size: 11px;
+    margin-top: auto;
+}
+
+.research-note {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+
+.materials {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.materials a {
+    display: block;
+    padding: 25px;
+    border: 1px solid #30251F;
+    color: #30251F;
+    text-decoration: none;
+}
+
+.materials a:hover {
+    background-color: #30251F;
+    color: #F5F0E8;
+}
+
+.end-page {
+    color: #30251F;
+    font-size: 13px;
+    text-align: center;
+    display: block;
+}
+
+.end-page:hover {
+    color: #98452E;
+}
+
+.market-reshetka {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.market-card {
+    border: 1px solid #30251F;
+    padding: 25px;
+}
+
+.market-number {
+    font-family: "NauryzRedKeds", sans-serif;
+    font-size: 45px;
+    color: #98452E;
+}
+
+.market-card:hover {
+    background-color: #E3D8C8;
+}
+
+@media (max-width: 767px) {
+    .market-grid {
+        grid-template-columns: 1fr;
+    }
+    .materials {
+        grid-template-columns: 1fr;
+    }
+}
+#program {
+    border-top: 1px solid #30251F;
+    border-bottom: 1px solid #30251F;
+    padding: 30px 0;
+    margin: 30px 0;
+}
+
+#program a {
+    color: #98452E;
+}
+
+.people-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.person-card {
+    border: 1px solid #30251F;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow-wrap: anywhere;
+}
+
+.person-photo {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.person-role {
+    color: #98452E;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.person-card h3 {
+    font-size: 24px;
+}
+
+.person-card a {
+    color: #30251F;
+    font-size: 12px;
+    margin-top: auto;
+}
+
+.person-card a:hover {
+    color: #98452E;
+}
+
+#works {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#works a {
+    color: #30251F;
+}
+
+@media (max-width: 991px) {
+    .people-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .people-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.survey-form {
+    max-width: 850px;
+    margin: 40px auto;
+    border: 1px solid #30251F;
+    padding: 30px;
+}
+
+.survey-question {
+    margin-bottom: 35px;
+}
+
+.survey-question label {
+    display: block;
+}
+
+.survey-question input[type="text"],
+.survey-question input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: 1px solid #30251F;
+    background-color: transparent;
+    color: #30251F;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.survey-question input:focus {
+    outline: 2px solid #98452E;
+}
+
+.radio-option {
+    margin-bottom: 12px;
+}
+
+.radio-option input {
+    accent-color: #98452E;
+    margin-right: 8px;
+}
+
+.survey-button {
+    background-color: #30251F;
+    color: #F5F0E8;
+    padding: 15px 25px;
+    border: 1px solid #30251F;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.survey-button:hover {
+    background-color: #98452E;
+    color: #F5F0E8;
+}
+
+@media (max-width: 767px) {
+    .survey-form {
+        padding: 15px;
+    }
+
+    .survey-button {
+        width: 100%;
+    }
+}
+
+калькулятор
+
+.calculator {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    border: 1px solid #30251F;
+}
+
+.calculator-field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.calculator-field input {
+    width: 150px;
+    padding: 10px;
+    border: 1px solid #30251F;
+    background-color: transparent;
+    color: #30251F;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.result-card {
+    background-color: #30251F;
+    color: #F5F0E8;
+    padding: 25px;
+}
+
+.result-card span {
+    font-family: "NauryzRedKeds", sans-serif;
+    font-size: clamp(25px, 4vw, 45px);
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 767px) {
+
+    .calculator {
+        padding: 15px;
+    }
+
+    .calculator-field {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .calculator-field input {
+        width: 100%;
+    }
+
+    .result-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.article-intro {
+    font-size: 20px;
+    color: #98452E;
+    max-width: 850px;
+}
+
+.article-source {
+    color: #30251F;
+    font-size: 12px;
+}
+
+.article-source:hover {
+    color: #98452E;
+}
+
+.article-quote {
+    font-family: "NauryzRedKeds", sans-serif;
+    font-size: clamp(24px, 4vw, 40px);
+    line-height: 1.3;
+    color: #98452E;
+    border-left: 4px solid #98452E;
+    padding: 20px 30px;
+    margin: 35px 0;
+}
+
+диаграммааааааааа
+
+.research-chart {
+    border: 1px solid #30251F;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+.chart-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.chart-track {
+    flex: 1;
+    background-color: #E3D8C8;
+}
+
+.chart-bar {
+    background-color: #98452E;
+    color: #F5F0E8;
+    padding: 10px;
+    text-align: right;
+}
+
+.bar-2003 {
+    width: 100%;
+}
+
+.bar-2019 {
+    width: 56.67%;
+}
+
+.bar-2020 {
+    width: 33.33%;
+}
+
+@media (max-width: 767px) {
+
+    .research-chart {
+        padding: 15px;
+    }
+
+    .chart-row {
+        gap: 10px;
+    }
+
+    .article-quote {
+        padding: 15px;
+    }
+}

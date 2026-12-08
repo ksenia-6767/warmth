@@ -1,0 +1,35 @@
+{
+    "program": {
+        "title": "Медиакоммуникации",
+        "university": "НИУ ВШЭ",
+        "description": "Бакалаврская программа Института медиа, объединяющая изучение медиакоммуникаций, продюсирования, менеджмента СМИ, анализа данных и создания медиапродуктов.",
+        "website": "https://www.hse.ru/ba/media/"
+    },
+
+    "people": [
+        {
+            "role": "Автор проекта",
+            "name": "Ерзикова Ксения",
+            "email": "ksmierzikova@edu.hse.ru",
+            "photo": "images/pusheen.jpg",
+            "link": "https://github.com/ksenia-6767/site",
+            "linkText": "Контрольная работа №1"
+        },
+        {
+            "role": "Академический руководитель",
+            "name": "Куманева Ирина Петровна",
+            "email": "ikumaneva@hse.ru",
+            "photo": "images/kum.jpg",
+            "link": "https://www.hse.ru/org/persons/528651936",
+            "linkText": "Страница на сайте ВШЭ"
+        },
+        {
+            "role": "Менеджер образовательной программы",
+            "name": "Чертан Елена Петровна",
+            "email": "epchertan@hse.ru",
+            "photo": "images/chert.jpg",
+            "link": "https://www.hse.ru/org/persons/103859222",
+            "linkText": "Страница на сайте ВШЭ"
+        }
+    ]
+}
